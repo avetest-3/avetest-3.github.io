@@ -1,0 +1,1 @@
+import{l as n}from"./pBLNJn9u.js";import{t as o}from"./DITK_m_z.js";function t(){const t=n(),{connectAndLogin:r}=o();return{requireHlLogin:function(){return!!t.isConnectLogin||(r(),!1)}}}export{t};

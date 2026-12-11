@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+function n(n){return"solana"===n||"tron"===n||"ton"===n||"sui"===n?n:"eth"}function t(t,i){return!i||!t?.chainFamilies||t.chainFamilies.includes(n(i))}function i(n){return n&&/^0x/i.test(n)?n:""}export{i as n,t as r,n as t};
